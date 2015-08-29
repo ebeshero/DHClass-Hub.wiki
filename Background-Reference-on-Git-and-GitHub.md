@@ -1,4 +1,4 @@
-*** Get Started with GitHub:** Obdurodon tutorial:
+* **Orientation to GitHub for Digital Humanities Students:**
 http://dh.obdurodon.org/github.xhtml
 
 * **How to create your own repository:**
