@@ -1,5 +1,4 @@
-* **Orientation to GitHub for Digital Humanities Students:**
-http://dh.obdurodon.org/github.xhtml
+* **Orientation to GitHub for Digital Humanities Students:** http://dh.obdurodon.org/github.xhtml
 
 * **How to create your own repository:**
 https://help.github.com/articles/create-a-repo/
