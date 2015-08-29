@@ -1,6 +1,9 @@
 ### Get Started with GitHub: Obdurodon tutorial:
 http://dh.obdurodon.org/github.xhtml
 
-### Reference on GitHub and Git shell commands:
+### How to create your own repository:
+https://help.github.com/articles/create-a-repo/
+
+### Command Line Git: Reference on GitHub Shell Commands:
 
 https://git-scm.com/doc
