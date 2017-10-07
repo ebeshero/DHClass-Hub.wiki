@@ -1,5 +1,5 @@
 Resources:
-- Syd's course materials from DHSI on [TEI Customization]
+- Syd Bauman's course materials from DHSI on [TEI Customization]
 (http://www.wwp.neu.edu/outreach/seminars/uvic_advanced_2016/)
 
 -Google Doc Worksheet: [conceptual modelling of TEI for your project](https://docs.google.com/spreadsheets/d/1Tc62iN7zeIax3cgcvd0FeydxKqYZ72PLAwTKWMdflsA/edit#gid=0) (save a copy to work on this in your own space)
