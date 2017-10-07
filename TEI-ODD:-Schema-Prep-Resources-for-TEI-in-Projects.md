@@ -1,8 +1,7 @@
 Resources:
 Syd Bauman's course materials from DHSI on [TEI Customization]
 (http://www.wwp.neu.edu/outreach/seminars/uvic_advanced_2016/)
-*See especially:*
-- [TEI architecture compared to Legos](http://www.wwp.neu.edu/outreach/seminars/uvic_advanced_2016/presentations/tei_classes/tei_architecture_04.xhtml)
+*See especially:* [TEI Modeling and Constraint (with legos)](http://www.wwp.neu.edu/outreach/seminars/uvic_advanced_2016/presentations/tei_classes/tei_architecture_01.xhtml)
 
 -Google Doc Worksheet: [conceptual modelling of TEI for your project](https://docs.google.com/spreadsheets/d/1Tc62iN7zeIax3cgcvd0FeydxKqYZ72PLAwTKWMdflsA/edit#gid=0) (save a copy to work on this in your own space)
 
