@@ -1,4 +1,4 @@
- We’re going to talk about how XPath can get you just one BIG result or like 156 different results depending on how you write it. So try this in the XPath window on any old XML file that has `<p>` elements for paragraphs:
+Let's think about **how** XPath can get you just one BIG result or perhaps hundreds of results depending on how you write it. So try this in the XPath window on any old XML file that has `<p>` elements for paragraphs:
 
 ```
 //p
