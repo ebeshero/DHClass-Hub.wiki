@@ -104,3 +104,25 @@ But there are SO many of these! 558 in fact. Let’s try to whittle it down and 
 ```
 
 See how that works? Now I get 95 results. Be careful of your syntax: take the `//p/count(descendant::persName)`  and take a look at the results. (When you set it at the end like that you should get a count for every `//p` element!) Then make it a filter with a predicate: get me all the <p> elements THAT HAVE a count greater than or less than or equal to a certain number! 
+
+### Normalizing Space
+
+Let's say that you wanted to see all the place names in the file. The first thing you would type would be:
+
+````
+//placeName
+````
+
+Notice how you get a lot of results! There is no way there can be that many place names, right? That's where our good friend ````distinct-values()```` comes in handy. By wrapping ````//placeName```` with ````distinct-values()````, the results will be cut in half. Scroll down the list of place names. See anything weird? How about some of the names have random odd spaces. That is what 'pretty print' does and well, we don't want that! Good news, there's an easy fix for this that we could solve right here in XPath and it's called ````normalize-space()````. This function isn't like any other function that you have worked with so far. You would assume that you would want to wrap ````//placeName```` with ````normalize-space()```` but actually it wont work. It needs to go down the tree and stop at each place name like this:
+
+````
+//placeName/normalize-space()
+````
+
+This will return all the place names again but without that weird spacing in some of the text. Now, we want the ```distinct-values()```` to wrap EVERYTHING!
+
+````
+distinct-values(//placeName/normalize-space())
+````
+
+Huzzah! We did it! Now we are all happy that all the spacing is normal and everything looks good!
