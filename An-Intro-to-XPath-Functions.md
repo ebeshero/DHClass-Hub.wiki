@@ -4,7 +4,7 @@
 //p
 ```
 
-Say your file has 156 paragraphs: you’ll get 156 different results for //p 
+Say your file has 156 paragraphs: you’ll get 156 different results for `//p`.
 But if you “wrap” that expression in a count() function, you get just *one* result:
 
 ```
