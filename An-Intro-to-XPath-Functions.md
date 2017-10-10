@@ -22,7 +22,7 @@ distinct-values(//placeName[@ref="#Tahiti"])
 ```
 
 It starts like this: `//placeName[@ref="#Tahiti"]`, and then you wrap that expression in parentheses to walk the WHOLE TREE first, and then run the function you put in front:
-`distinct-values(//placeName[@ref=“#Tahiti”])`
+`distinct-values(//placeName[@ref="#Tahiti"])`
 
 Getting the hang of this? Well, here’s one more, *different* way to write a function, and that’s when we actually want MULTIPLE results for every node we land on. Sometimes I use the wildcard `*` (asterisk) to land me on **whatever element** is sitting where I tell XPath to go because I’m trying to find out what all I used as a child or descendant or sibling of something. Let’s say I want XPath to take me to **whatever** elements I set as the immediate children of `<p>`, I’d say:
 
