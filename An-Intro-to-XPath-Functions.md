@@ -46,7 +46,7 @@ distinct-values(//p/*/name())
 
 See how those can work together? But name() still has got to sit at the end of an expression to stop on each node and ask its name. 
 
-### Using Functions Inside Predicates
+### Using Functions Inside Predicates, and the not() Function
 Remember that predicates are basically filters. You say, find me all the paragraphs that have a persName in them as a descendant like this:
 
 ```
@@ -55,7 +55,7 @@ Remember that predicates are basically filters. You say, find me all the paragra
 
 and that will return all the paragraphs that have persName children or grandchildren, great-grandchildren, as far deep as the element nesting goes inside the paragraphs.
 
-Now, what if we wanted to stop on `<p>` elements that did NOT have something? That's where we use the not() function, and we pretty much always use that one inside a predicate filter to return a boolean "not true" condition: Show me the paragraphs that do NOT have any persName descendants like this:
+Now, what if we wanted to stop on `<p>` elements that did NOT have something? That's where we use the `not()` function, and we pretty much always use that one inside a predicate filter to return a boolean "not true" condition: Show me the paragraphs that do NOT have any persName descendants like this:
 
 ```
 //p[not(descendant::persName)]
@@ -113,9 +113,9 @@ Comparison Operators tell you when things are equivalent to other things, and we
 
 ### Comparison Operators
 
-OK—that last one was just an example of some surgical precision we can use with XPath! But more typically when we pull out the = sign or greater-than or less-than, we’re doing a comparison of values (usually numerical values, but sometimes to see if there’s  a string of text that completely equals what we landed on). 
+OK—that last one was just an example of some surgical precision we can use with XPath! But more typically when we pull out the `=` sign or greater-than or less-than, we’re doing a comparison of values (usually numerical values, but sometimes to see if there’s  a string of text that completely equals what we landed on). 
 Read about these on the awesome "XPath Functions we use the most" page: [http://dh.obdurodon.org/functions.xhtml](http://dh.obdurodon.org/functions.xhtml) : Scroll down to the end of the page and read up on General vs. Value comparisons, and let’s take a look at a real life example:
-Let’s say we’re hunting for all the //p elements in the Forster voyage file that have <persName> elements as children or descendants. We’d write:
+Let’s say we’re hunting for all the `//p` elements in the Forster voyage file that have `<persName>` elements as children or descendants. We’d write:
 
 ```
 //p[descendant::persName]
