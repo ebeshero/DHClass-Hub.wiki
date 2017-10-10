@@ -86,7 +86,7 @@ and
 
 Do you see it? The results give you just the inside text of the element persName for that second one.
 
-Now, try something similar with <p> elements:
+Now, try something similar with `<p>` elements:
 
 ```
 //p/*
