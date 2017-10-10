@@ -46,6 +46,30 @@ distinct-values(//p/*/name())
 
 See how those can work together? But name() still has got to sit at the end of an expression to stop on each node and ask its name. 
 
+### Using Functions Inside Predicates
+Remember that predicates are basically filters. You say, find me all the paragraphs that have a persName in them as a descendant like this:
+
+```
+//p[descendant::persName]
+```
+
+and that will return all the paragraphs that have persName children or grandchildren, great-grandchildren, as far deep as the element nesting goes inside the paragraphs.
+
+Now, what if we wanted to stop on `<p>` elements that did NOT have something? That's where we use the not() function, and we pretty much always use that one inside a predicate filter to return a boolean "not true" condition: Show me the paragraphs that do NOT have any persName descendants like this:
+
+```
+//p[not(descendant::persName)]
+```
+I return 446 of these in the Forster file. 
+
+#### Special Filtering Situations: Stacking Predicates Side by Side:
+Notice you can stack these predicates side by side or join them with `and` or `or`: Find me the paragraphs that DON'T have persNames but DO have placeNames:
+
+```
+//p[not(descendant::persName)][descendant::placeName]
+```
+In the Forster file I get 231 of these interesting paragraphs, where ONLY places but no people mentioned.
+
 ### Text Node! `text()`
 
 Finally, there’s the `text()` node: what’s that? When you stop on an element in XPath and it has mixed content inside (text and other elements), you can actually treat the text inside as **one** of the children, though XPath doesn’t do that by default. You need to say, ONLY return the text() portion of this element. Take a look in your XPath window in the Forster file  at the difference between:
