@@ -36,7 +36,7 @@ But that just shows me the **insides** of the elements down in the results windo
 //p/*/name()
 ```
 
-Try that in our Forster voyage file and get a sense of how those two expressions are different! ALSO get a sense of why we put `name()` at the end of the XPath expression instead of wrapping the function around the whole thing. We don’t want to walk the whole tree first, and if you try to wrap that expression `(//p/*)` with `name()` in front, you’ll get an error message: “A sequence of more than one item is not allowed as the argument of name” or something like that. That’s because `name()` gets you a single individual name at each node. 
+Try that in our Forster voyage file and get a sense of how those two expressions are different! ALSO get a sense of why we put `name()` at the *end* of the XPath expression instead of wrapping the function around the whole thing. We don’t want to walk the whole tree first, and if you try to wrap that expression `(//p/*)` with `name()` in front, you’ll get an error message: “A sequence of more than one item is not allowed as the argument of name” or something like that. That’s because `name()` gets you a single individual name at each node. 
 
 Once you’ve returned those element names, wouldn’t you want to get their `distinct-values()`? Well, you can build up from there…wrap the **whole** expression out to `name()` and take your function like so:
 
