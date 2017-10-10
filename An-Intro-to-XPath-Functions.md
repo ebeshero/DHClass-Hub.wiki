@@ -15,14 +15,14 @@ and that is the number 156.
 
 `(//p)` says, walk the whole tree, then do what I tell you—which is get me a number count (just one result). There’s a bunch of numerical calculations you can do with XPath like that, but `count()` is one we use a lot, like to get a raw count of the number of times we marked a `<placeName>` or a `<geo>` element in Book 1 of that Forster voyage log for example.
 
-`distinct-values()` is my all-time favorite XPath function, and you’ll be using it in the next homework. Let’s say you marked up every time someone referred to a popular place like Tahiti, but there were a few different ways of spelling and writing Tahiti (Otaheite was one, and Kahiki is another, for example!) When you and your team got to work on marking up Tahiti references, you wanted to see all the different names used for that place. So that’s where you use the distinct-values() function, to **get rid of duplicates** and make you one master list of each distinctly different way of referring to it. So say you had 230 different Tahiti references, but only 5 different ways of referring to Tahiti: If you coded those like this in your document: <place ref=“#Tahiti”>, you could write your distinct-values function like this:
+`distinct-values()` is my all-time favorite XPath function, and you’ll be using it in the next homework. Let’s say you marked up every time someone referred to a popular place like Tahiti, but there were a few different ways of spelling and writing Tahiti (Otaheite was one, and Kahiki is another, for example!) When you and your team got to work on marking up Tahiti references, you wanted to see all the different names used for that place. So that’s where you use the distinct-values() function, to **get rid of duplicates** and make you one master list of each distinctly different way of referring to it. So say you had 230 different Tahiti references, but only 5 different ways of referring to Tahiti: If you coded those like this in your document: `<placeName ref="#Tahiti">`, you could write your distinct-values function like this:
 
 ```
-distinct-values(//place[@ref="#Tahiti"])
+distinct-values(//placeName[@ref="#Tahiti"])
 ```
 
-It starts like this: `//place[@ref="#Tahiti"]`, and then you wrap that expression in parentheses to walk the WHOLE TREE first, and then run the function you put in front:
-`distinct-values(//place[@ref=“#Tahiti”])`
+It starts like this: `//placeName[@ref="#Tahiti"]`, and then you wrap that expression in parentheses to walk the WHOLE TREE first, and then run the function you put in front:
+`distinct-values(//placeName[@ref=“#Tahiti”])`
 
 Getting the hang of this? Well, here’s one more, *different* way to write a function, and that’s when we actually want MULTIPLE results for every node we land on. Sometimes I use the wildcard `*` (asterisk) to land me on **whatever element** is sitting where I tell XPath to go because I’m trying to find out what all I used as a child or descendant or sibling of something. Let’s say I want XPath to take me to **whatever** elements I set as the immediate children of `<p>`, I’d say:
 
