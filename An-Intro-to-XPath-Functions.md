@@ -46,7 +46,7 @@ distinct-values(//p/*/name())
 
 See how those can work together? But name() still has got to sit at the end of an expression to stop on each node and ask its name. 
 
-### Using Functions Inside Predicates, and the not() Function
+### Using Functions Inside Predicates, and the `not()` Function
 Remember that predicates are basically filters. You say, find me all the paragraphs that have a persName in them as a descendant like this:
 
 ```
