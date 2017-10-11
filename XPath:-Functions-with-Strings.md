@@ -29,15 +29,41 @@ With the Forster file open, let's take a look at some of the matches() expressio
 **Notice the use of the dot `.` in the above expressions.** The dot is our indicator of the `self::` axis, where the XPath expression has taken us right now, and we typically use it in XPath expressions that need to process each node one by one. 
 
 
-### Surgical Precision with the text() node:
-Now let's look at what happens when we process an element node, vs. a text() child node:
+### Precise Location of Strings with the text() node:
+Notice that matches() does a "deep dive" and if there's ANY match that's a deep descendant of the node you're checking, it'll return its match. But sometimes you have a **general** sense of where to look, but you want to find out more specific information about **where** that information turns up. 
+
+What if we knew we wanted to find a sequence of two or more numbers, and we want to a) try to find it only when it is in the text() node child of the body paragraph (and no deeper than that)? We'd need to specify that we want to search in the `text()` node, remembering that this is sitting in a child relationship (on the child:: axis) just below the `<p>`:
 
 ```
-//p/text()[matches(., '[0-9]')]
-//div/text()[matches(., '[0-9]']
-
-//div/text()[matches(., '[0-9]']/parent::*
+//p/text()[matches(., '[0-9]+')]
 ```
+
+Okay, but what if ONLY know this string of one or more numbers could appear somewhere inside the chapter div elements? We still want to find out WHERE it is, though. Let's take this in stages:
+
+First, let's find the text() node that holds our match!
+```
+//div[@type="chapter"]//*/text()[matches(., '[0-9]+')]
+```
+
+Now, let's take a look **up** at the parent:: element, whatever it is!  
+```
+//div[@type="chapter"]//*/text()[matches(., '[0-9]+')]/parent::*
+```
+And we can even ask its name:
+
+```
+//div[@type="chapter"]//*/text()[matches(., '[0-9]+')]/parent::*/name()
+```
+And say you wanted to get distinct values of those element names, for those elements that hold digits in their text node children:
+
+```
+distinct-values(//div[@type="chapter"]//*/text()[matches(., '[0-9]+')]/parent::*/name())
+```
+We've built a pretty complex expression now, but we did it by building up in small stages. 
+
+
+### Editing a string: String Surgery! 
+
 ### Splicing strings together from different nodes: `concat()` strings that are equivalent: in a one-to-one relationship
 The `concat()` function takes the text contents of nodes and splices them together. It can take **two or more** arguments, but those arguments need to be expressed in a **one-to-one** relationship with each other. We typically concatenate strings from the point of view of one XPath navigation down the tree. So, let's say we want to connect the `@type` from each `<div>` element in the Forster file with the text of the `<head>` element that is immediately below it. These exist in a one-to-one relationship, so I can always expect to find one `@xml:id` and one `<head>` element in every `<div>` in the Forster file. So  can do a `concat()` function to join their strings together like so:
 
