@@ -61,8 +61,16 @@ distinct-values(//div[@type="chapter"]//*/text()[matches(., '[0-9]+')]/parent::*
 ```
 We've built a pretty complex expression now, but we did it by building up in small stages. 
 
+### substring-before() and substring-after()
+These take two arguments, the same haystack-and-needle configuration we discussed above, only 
 
-### Editing a string: String Surgery! 
+
+### Editing a string: String Surgery with translate()
+The translate() function actually takes **three** arguments! That's because it's used to make micro-edits in a string, which we might think of as "string surgery"! Let's say (for some odd reason) you wanted to remove the letter "e" from each of the persNames in the teiHeader of the Forster file, and replace it with a % sign?  
+
+EXAMPLE (coming): 
+
+This will also do things like remove and replace letters out of sequence with one another. See the example on The XPath Functions we use most.
 
 ### Splicing strings together from different nodes: `concat()` strings that are equivalent: in a one-to-one relationship
 The `concat()` function takes the text contents of nodes and splices them together. It can take **two or more** arguments, but those arguments need to be expressed in a **one-to-one** relationship with each other. We typically concatenate strings from the point of view of one XPath navigation down the tree. So, let's say we want to connect the `@type` from each `<div>` element in the Forster file with the text of the `<head>` element that is immediately below it. These exist in a one-to-one relationship, so I can always expect to find one `@xml:id` and one `<head>` element in every `<div>` in the Forster file. So  can do a `concat()` function to join their strings together like so:
