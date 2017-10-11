@@ -79,7 +79,6 @@ The `concat()` function takes the text contents of nodes and splices them togeth
 
 ```
 //div[@type]/concat(./@type, ./head)
-
 ```
 Let's take a close look at what I did: First I went down the tree to find the div elements with an `@type` attribute. Then, one by one, I asked the concatenate function to stop on each one and output the value of `@type` together with the contents of `<head>`. See how that works?  concat() will give you errors if you try to concatenate **one** thing with **multiple things**.
 
