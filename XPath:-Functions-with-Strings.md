@@ -35,3 +35,5 @@ Now let's look at what happens when we process an element node, vs. a text() chi
 
 //div/text()[matches(., '[0-9]']/parent::*
 ```
+
+### Making a big ball of strings: `string-join()` and `concat()`
