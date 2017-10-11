@@ -26,6 +26,9 @@ With the Forster file open, let's take a look at some of the matches() expressio
 
 //p[matches(., '[0-9]$')]  (Now that we put a `$` at the end of the regex expression, we get 33 results here. Look at the results and let's talk about the regex `^` and `$` here and what they mean in the XPath context! When we were working with plain text files, these regex symbols referred to the start or end of a line of text, but here in XPath they more precisely refer to the start or end of an XML node.)
 ```
+**Notice the use of the dot `.` in the above expressions.** The dot is our indicator of the `self::` axis, where the XPath expression has taken us right now, and we typically use it in XPath expressions that need to process each node one by one. 
+
+
 ### Surgical Precision with the text() node:
 Now let's look at what happens when we process an element node, vs. a text() child node:
 
@@ -35,5 +38,28 @@ Now let's look at what happens when we process an element node, vs. a text() chi
 
 //div/text()[matches(., '[0-9]']/parent::*
 ```
+### Splicing strings together from different nodes: `concat()` strings that are equivalent: in a one-to-one relationship
+The `concat()` function takes the text contents of nodes and splices them together. It can take **two or more** arguments, but those arguments need to be expressed in a **one-to-one** relationship with each other. We typically concatenate strings from the point of view of one XPath navigation down the tree. So, let's say we want to connect the `@type` from each `<div>` element in the Forster file with the text of the `<head>` element that is immediately below it. These exist in a one-to-one relationship, so I can always expect to find one `@xml:id` and one `<head>` element in every `<div>` in the Forster file. So  can do a `concat()` function to join their strings together like so:
 
-### Making a big ball of strings: `string-join()` and `concat()`
+```
+//div[@type]/concat(./@type, ./head)
+
+```
+Let's take a close look at what I did: First I went down the tree to find the div elements with an `@type` attribute. Then, one by one, I asked the concatenate function to stop on each one and output the value of `@type` together with the contents of `<head>`. See how that works?  concat() will give you errors if you try to concatenate **one** thing with **multiple things**.
+
+### Making a big ball of strings: `string-join()` and its two arguments:
+We use the string-join() function in a more macro way, to take all of a collection of nodes and glue them together in a single string, with a **separator** like a comma and a little white space. This is a string function that we run in a global way so that it walks the whole tree, collects its results, and stitches them together using a text separator that we designate. It's how we can output a comma-separated listing of the results of a node.
+
+Example: Let's make a string-joined list of the persName elements in the teiHeader of our Forster file. Our separator will be a comma and a white space. The first argument is all the nodes we want to process, and the second is the little separator we'll place in between each one.
+```
+string-join(//teiHeader//persName/normalize-space(), ', ')
+```
+
+Just for fun, you can play around with your separators!
+```
+string-join(//teiHeader//persName/normalize-space(), '?! ')
+```
+
+
+
+
