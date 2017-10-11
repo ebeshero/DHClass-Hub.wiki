@@ -68,7 +68,9 @@ These take two arguments, the same haystack-and-needle configuration we discusse
 ### Editing a string: String Surgery with translate()
 The translate() function actually takes **three** arguments! That's because it's used to make micro-edits in a string, which we might think of as "string surgery"! Let's say (for some odd reason) you wanted to remove the letter "e" from each of the persNames in the teiHeader of the Forster file, and replace it with a % sign?  
 
-EXAMPLE (coming): 
+````
+//teiHeader//persName/translate(., 'e', '%')
+````
 
 This will also do things like remove and replace letters out of sequence with one another. See the example on The XPath Functions we use most.
 
@@ -93,7 +95,6 @@ Just for fun, you can play around with your separators!
 ```
 string-join(//teiHeader//persName/normalize-space(), '?! ')
 ```
-
 
 
 
