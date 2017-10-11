@@ -29,6 +29,7 @@ With the Forster file open, let's take a look at some of the matches() expressio
 ### Surgical Precision with the text() node:
 Now let's look at what happens when we process an element node, vs. a text() child node:
 
+```
 //p/text()[matches(., '[0-9]')]
 //div/text()[matches(., '[0-9]']
 
