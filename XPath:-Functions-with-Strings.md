@@ -22,8 +22,12 @@ The XPath node is your haystack, and the string is the "needle" you're hunting f
 With the Forster file open, let's take a look at some of the matches() expression. You can tell your friends that in DH class, we like to play with matches()! ;-) 
 
 ```
-//p[matches(., '[0-9]')]   (We get 589 items, and notice that these match all the way deep down, into descendant elements!)
+//p[matches(., '[0-9]')]   
+```
 
+(We get 589 items, and notice that these match all the way deep down, into descendant elements!)
+
+```
 //p[matches(., '[0-9]$')]  (Now that we put a `$` at the end of the regex expression, we get 33 results here. Look at the results and let's talk about the regex `^` and `$` here and what they mean in the XPath context! When we were working with plain text files, these regex symbols referred to the start or end of a line of text, but here in XPath they more precisely refer to the start or end of an XML node.)
 ```
 **Notice the use of the dot `.` in the above expressions.** The dot is our indicator of the `self::` axis, where the XPath expression has taken us right now, and we typically use it in XPath expressions that need to process each node one by one. 
