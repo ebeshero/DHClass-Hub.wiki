@@ -62,7 +62,7 @@ distinct-values(//div[@type="chapter"]//*/text()[matches(., '[0-9]+')]/parent::*
 We've built a pretty complex expression now, but we did it by building up in small stages. 
 
 ### substring-before() and substring-after()
-These take two arguments, the same haystack-and-needle configuration we discussed above, only 
+These take two arguments, the same haystack-and-needle configuration we discussed above, only these return a piece of string *before* or *after* something you designate. `substring-after()` can be used to return a bit of text after a `#` that you know is always in front of it, for example. 
 
 
 ### Editing a string: String Surgery with translate()
@@ -94,6 +94,5 @@ Just for fun, you can play around with your separators!
 ```
 string-join(//teiHeader//persName/normalize-space(), '?! ')
 ```
-
 
 
