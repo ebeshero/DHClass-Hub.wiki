@@ -54,9 +54,11 @@ Assignment 3 due; review and discussion. Next assignments.
 Midsemester Project Milestone: Take stock: what do you need? 
 Presentation options
 
-#### Week 7 (2/19 - 2/23)  NOTE: TEI Council meeting in Cologne may affect part of this week
+#### Week 7 (2/19 - 2/23)  
+NOTE: TEI Council meeting in Cologne may affect part of this week
 
-#### Week 8 (2/26 - 3/2) NOTE: TEI Council meeting in Cologne may affect part of this week
+#### Week 8 (2/26 - 3/2) 
+NOTE: TEI Council meeting in Cologne may affect part of this week
 
 #### Spring Break: 3/4 - 3/10
 
