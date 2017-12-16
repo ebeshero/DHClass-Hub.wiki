@@ -1,15 +1,16 @@
 ## Spring 2018 (scheduled either as independent study credit, or as Hum or Socsci 1051)
 
-### Organization
-Meeting Times: TBA; group sessions facilitated by Hangouts once per week: T or H 5:30 - 6:45 pm?
-GitHub and Google Hangouts provide ongoing connections for our group.
-Assignments to be submitted on GitHub, on the newtFire web server, or on the newtFire eXist-db as required. (You may be working on web space elsewhere, and we can create alternate arrangements, but the newtFire server provides a shared environment for experimentation for our course.)
-
-Instructor: Elisa Beshero-Bondar
-E-mail: ebb8 at pitt.edu; GitHub: ebeshero 
 
 ### Description: 
 This is a course organized to suit the needs of coders experienced in the XML family of languages with digital humanities projects they wish to pursue in connection with a small, actively supportive network of ongoing learners and teachers. 
+
+### Organization
+*Instructor*: Elisa Beshero-Bondar
+*Contact info*: E-mail: ebb8 at pitt.edu; GitHub: ebeshero 
+
+*Meeting Times*: TBA; group sessions facilitated by Hangouts once per week: T or H 5:30 - 6:45 pm?
+GitHub and Google Hangouts provide ongoing connections for our group.
+Assignments to be submitted on GitHub, on the newtFire web server, or on the newtFire eXist-db as required. (You may be working on web space elsewhere, and we can create alternate arrangements, but the newtFire server provides a shared environment for experimentation for our course.)
 
 ### Schedule:
 
