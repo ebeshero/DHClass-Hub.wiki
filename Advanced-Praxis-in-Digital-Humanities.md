@@ -34,14 +34,25 @@ First assignments; assignment for next week
 Assignment 1 due; review and discussion. Set new assignments and learning tasks. 
 eXist-db and website setup: accounts and project files
 
+* Later in week: formal assignment review comments
+
 #### Week 3 (1/22 - 1/26)
-Assignment 1 due; review and discussion. Set new assignments and learning tasks. 
+Assignment 2 due; review and discussion. Next assignments.
+
+* Later in week: formal assignment review comments
 
 #### Week 4 (1/29 - 2/2)
+Assignment 2 due; review and discussion. Next assignments.
+
+* Later in week: formal assignment review comments
 
 #### Week 5 (2/5 - 2/9)
+Assignment 3 due; review and discussion. Next assignments.
+* Later in week: formal assignment review comments
 
 #### Week 6 (2/12 - 2/16)
+Midsemester Project Milestone: Take stock: what do you need? 
+Presentation options
 
 #### Week 7 (2/19 - 2/23)  NOTE: TEI Council meeting in Cologne may affect part of this week
 
