@@ -6,7 +6,7 @@ meetings: individually arranged; group sessions once per week T or H 5:30 - 6:45
 ## Description: 
 This is a course organized to suit the needs of coders experienced in the XML family of languages with digital humanities projects they wish to pursue in connection with a small, actively supportive network of ongoing learners and teachers. 
 
-## Schedule: (from week of M Jan. 8 to week of F April 20)
+## Schedule:
 
 ### Week 1 (1/8 - 1/12)
 * Project proposals
