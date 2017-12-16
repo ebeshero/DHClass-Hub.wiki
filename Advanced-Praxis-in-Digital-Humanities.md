@@ -21,7 +21,7 @@ This is a course organized to suit the needs of coders experienced in the XML fa
 * Assess: What common needs do we see in our group?
 
 First assignments; assignment for next week
-* Assignments may include identifying and sharing readings on particular methods and practices with the group. 
+* Assignments may include identifying and responding to readings on particular methods and practices with the group. 
 
 Regular schedule of individual check-ins with Elisa:
 * Set regular due dates for assignments and weekly delivery of feedback: (For example: if we meet on Tuesdays, assignments are due for review by the group before the meeting time.) Each student is assigned a specific task for the following week. 
