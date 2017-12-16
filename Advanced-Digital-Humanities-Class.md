@@ -1,10 +1,58 @@
-Spring 2018 (scheduled either as independent study credit, or as Hum or Socsci 1051)
+# Advanced Praxis in Digital Humanities  
+## Spring 2018 (scheduled either as independent study credit, or as Hum or Socsci 1051)
 meetings: individually arranged; group sessions once per week T or H 5:30 - 6:45 pm?
 
-Schedule:
+## Instructor: Elisa Beshero-Bondar
 
-Week 
+## Description: 
+This is a course organized to suit the needs of coders experienced in the XML family of languages with digital humanities projects they wish to pursue in connection with a small, actively supportive network of ongoing learners and teachers. 
 
-Week 
+## Schedule: (from week of M Jan. 8 to week of F April 20)
+
+### Week 1 (1/8 - 1/12)
+* Project proposals
+* GitHub repos: revisiting/setting up 
+* What do you need for your project? Identify: 
+1. technologies to be reviewed
+1. technologies and methods to learn this semester
+* Assess: What common needs do we see in our group?
+
+First assignments; assignment for next week
+* Assignments may include identifying and sharing readings on particular methods and practices with the group. 
+
+Regular schedule of individual check-ins with Elisa:
+* Set regular due dates for assignments and weekly delivery of feedback: (For example: if we meet on Tuesdays, assignments are due for review by the group before the meeting time.) Each student is assigned a specific task for the following week. 
+
+
+Week 2 (1/15 - 1/19)
+
+Week 3 (1/22 - 1/26)
+
+Week 4 (1/29 - 2/2)
+
+Week 5 (2/5 - 2/9)
+
+Week 6 (2/12 - 2/16)
+
+Week 7 (2/19 - 2/23)  NOTE: TEI Council meeting in Cologne may affect part of this week
+
+Week 8 (2/26 - 3/2) NOTE: TEI Council meeting in Cologne may affect part of this week
+
+Spring Break: 3/4 - 3/10
+
+Week 9 (3/12 - 3/16)
+
+Week 10 (3/19 - 3/23): Sigma Tau Delta Convention: 3/21 - 3/24
+
+Week 11 (3/26 - 3/30)
+
+Week 12 (4/2 - 4/6)
+
+Week 13 (4/9 - 4/13)
+
+Week 14 (4/16 - 4/20)
+
+Week 15 (Finals Week)
+
 
 
