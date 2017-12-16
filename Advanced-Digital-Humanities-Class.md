@@ -13,8 +13,8 @@ This is a course organized to suit the needs of coders experienced in the XML fa
 * Project proposals
 * GitHub repos: revisiting/setting up 
 * What do you need for your project? Identify: 
-1. technologies to be reviewed
-1. technologies and methods to learn this semester
+* * technologies to be reviewed
+* * technologies and methods to learn this semester
 * Assess: What common needs do we see in our group?
 
 First assignments; assignment for next week
