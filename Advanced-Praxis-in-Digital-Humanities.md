@@ -1,7 +1,7 @@
 ## Spring 2018 (scheduled either as independent study credit, or as Hum or Socsci 1051)
 meetings: individually arranged; group sessions once per week T or H 5:30 - 6:45 pm?
 
-## Instructor: Elisa Beshero-Bondar
+Instructor: Elisa Beshero-Bondar
 
 ## Description: 
 This is a course organized to suit the needs of coders experienced in the XML family of languages with digital humanities projects they wish to pursue in connection with a small, actively supportive network of ongoing learners and teachers. 
