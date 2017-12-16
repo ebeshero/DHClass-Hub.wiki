@@ -1,5 +1,5 @@
 ## Spring 2018 
-scheduled either as independent study credit, or as Hum 1050 or Socsci 1051
+scheduled either as independent study credit, or as Human 1050 or Socsci 1051
 
 
 ### Description: 
