@@ -3,12 +3,12 @@ meetings: individually arranged; group sessions once per week T or H 5:30 - 6:45
 
 Instructor: Elisa Beshero-Bondar
 
-## Description: 
+### Description: 
 This is a course organized to suit the needs of coders experienced in the XML family of languages with digital humanities projects they wish to pursue in connection with a small, actively supportive network of ongoing learners and teachers. 
 
-## Schedule:
+### Schedule:
 
-### Week 1 (1/8 - 1/12)
+#### Week 1 (1/8 - 1/12)
 * Project proposals
 * GitHub repos: revisiting/setting up 
 * What do you need for your project? Identify: 
