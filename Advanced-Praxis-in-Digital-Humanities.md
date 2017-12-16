@@ -62,7 +62,8 @@ Presentation options
 
 #### Week 9 (3/12 - 3/16)
 
-#### Week 10 (3/19 - 3/23): Sigma Tau Delta Convention: 3/21 - 3/24 (DH Roundtable panel: Audrey, Bri, Gabi, Jon)
+#### Week 10 (3/19 - 3/23): Sigma Tau Delta Convention: 3/21 - 3/24 
+(DH Roundtable panel: Audrey, Bri, Gabi, Jon)
 
 #### Week 11 (3/26 - 3/30)
 
