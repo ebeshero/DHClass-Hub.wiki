@@ -8,6 +8,7 @@ This is a course organized to suit the needs of coders experienced in the XML fa
 ### Organization
 **Instructor**: Elisa Beshero-Bondar
 **Contact info**: E-mail: ebb8 at pitt.edu; GitHub: ebeshero 
+**Office hours**: Online availability: T H 8 - 10 am; In-office: TBA; by appointment
 
 **Meeting Times**: TBA; group sessions facilitated by Hangouts once per week: T or H 5:30 - 6:45 pm?
 GitHub and Google Hangouts provide ongoing connections for our group.
@@ -26,7 +27,6 @@ Assignments to be submitted on GitHub, on the newtFire web server, or on the new
 First assignments; assignment for next week
 * Assignments may include identifying and responding to readings on particular methods and practices with the group. 
 
-Regular schedule of individual check-ins with Elisa:
 * Set regular due dates for assignments and weekly delivery of feedback: (For example: if we meet on Tuesdays, assignments are due for review by the group before the meeting time.) Each student is assigned a specific task for the following week. 
 
 
