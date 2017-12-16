@@ -30,35 +30,38 @@ First assignments; assignment for next week
 * Set regular due dates for assignments and weekly delivery of feedback: (For example: if we meet on Tuesdays, assignments are due for review by the group before the meeting time.) Each student is assigned a specific task for the following week. 
 
 
-Week 2 (1/15 - 1/19)
+#### Week 2 (1/15 - 1/19)
+Assignment 1 due; review and discussion. Set new assignments and learning tasks. 
+eXist-db and website setup: accounts and project files
 
-Week 3 (1/22 - 1/26)
+#### Week 3 (1/22 - 1/26)
+Assignment 1 due; review and discussion. Set new assignments and learning tasks. 
 
-Week 4 (1/29 - 2/2)
+#### Week 4 (1/29 - 2/2)
 
-Week 5 (2/5 - 2/9)
+#### Week 5 (2/5 - 2/9)
 
-Week 6 (2/12 - 2/16)
+#### Week 6 (2/12 - 2/16)
 
-Week 7 (2/19 - 2/23)  NOTE: TEI Council meeting in Cologne may affect part of this week
+#### Week 7 (2/19 - 2/23)  NOTE: TEI Council meeting in Cologne may affect part of this week
 
-Week 8 (2/26 - 3/2) NOTE: TEI Council meeting in Cologne may affect part of this week
+#### Week 8 (2/26 - 3/2) NOTE: TEI Council meeting in Cologne may affect part of this week
 
-Spring Break: 3/4 - 3/10
+#### Spring Break: 3/4 - 3/10
 
-Week 9 (3/12 - 3/16)
+#### Week 9 (3/12 - 3/16)
 
-Week 10 (3/19 - 3/23): Sigma Tau Delta Convention: 3/21 - 3/24
+#### Week 10 (3/19 - 3/23): Sigma Tau Delta Convention: 3/21 - 3/24 (DH Roundtable panel: Audrey, Bri, Gabi, Jon)
 
-Week 11 (3/26 - 3/30)
+#### Week 11 (3/26 - 3/30)
 
-Week 12 (4/2 - 4/6)
+#### Week 12 (4/2 - 4/6) Schedule Pitt project presentations
 
-Week 13 (4/9 - 4/13)
+#### Week 13 (4/9 - 4/13)
 
-Week 14 (4/16 - 4/20)
+#### Week 14 (4/16 - 4/20)
 
-Week 15 (Finals Week)
+#### Week 15 (Finals Week)
 
 
 
