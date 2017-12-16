@@ -14,7 +14,14 @@ This is a course organized to suit the needs of coders experienced in the XML fa
 GitHub and Google Hangouts provide ongoing connections for our group.
 Assignments to be submitted on GitHub, on the newtFire web server, or on the newtFire eXist-db as required. (You may be working on web space elsewhere, and we can create alternate arrangements, but the newtFire server provides a shared environment for experimentation for our course.)
 
-### Evaluation: Students are evaluated on the basis of sustained, regular and engaged participation and project development. They are also evaluated on their helpful contributions to each other's work, a presentation toward the end of the course, and the final project. (Weightings of each component to be posted.)
+### Evaluation: 
+Students are evaluated on the basis of the following components: 
+* sustained, regular, and engaged participation and project development (20%) 
+* demonstrated learning and application of new skills (20%) 
+* evidence of helpful contributions to each other's work (20%)
+* a presentation toward the end of the course (10%) 
+* the accomplishment of the final project. (30%)  
+(Note: Weightings of each component may be modified on discussion with the group.)
 
 ### Schedule:
 
