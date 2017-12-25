@@ -8,6 +8,9 @@ https://help.github.com/articles/create-a-repo/
 * **Command Line Git Reference** 
 https://git-scm.com/doc
 
+* **Working in Branches: basic guide**
+https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
+
 * **Merging Specific Files from Another Branch**
 http://jasonrudolph.com/blog/2009/02/25/git-tip-how-to-merge-specific-files-from-another-branch/
 
