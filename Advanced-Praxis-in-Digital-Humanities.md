@@ -8,9 +8,9 @@ This is a course organized to suit the needs of coders experienced in the XML fa
 ### Organization
 **Instructor**: Elisa Beshero-Bondar
 **Contact info**: E-mail: ebb8 at pitt.edu; GitHub: ebeshero 
-**Office hours**: Online availability: T H 8 - 10 am; In-office: TBA; by appointment
+**Office hours**: Online availability: most T/H 8 - 10 am (check with me); In-office: TBA; by appointment
 
-**Meeting Times**: TBA; group sessions facilitated by Hangouts once per week: T or H 5:30 - 6:45 pm?
+**Meeting Times**: group sessions facilitated by Hangouts once (or twice as needed) per week: **T 5:30 - 6:45 pm**; with additional meetings as needed on **H 5:30 - 6:45 PM**
 GitHub and Google Hangouts provide ongoing connections for our group.
 Assignments to be submitted on GitHub, on the newtFire web server, or on the newtFire eXist-db as required. (You may be working on web space elsewhere, and we can create alternate arrangements, but the newtFire server provides a shared environment for experimentation for our course.)
 
