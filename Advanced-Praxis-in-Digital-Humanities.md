@@ -5,6 +5,10 @@ scheduled either as independent study credit, or as Human 1050 or Socsci 1051
 ### Description: 
 This is a course organized to suit the needs of coders experienced in the XML family of languages with digital humanities projects they wish to pursue in connection with a small, actively supportive network of ongoing learners and teachers. 
 
+### Available Project Repos:
+* Audrey and Bri: https://github.com/ahunker/Hamilton-Project
+* Zac: https://github.com/zme1/toscana
+* Stacey: https://github.com/setriplette/golden_age
 ### Organization
 **Instructor**: Elisa Beshero-Bondar
 **Contact info**: E-mail: ebb8 at pitt.edu; GitHub: ebeshero 
@@ -32,11 +36,6 @@ Students are evaluated on the basis of the following components:
    * technologies to be reviewed
    * technologies and methods to learn this semester
 * Assess: What common needs do we see in our group?
-
-##### Available Project Repos:
-* Audrey and Bri: https://github.com/ahunker/Hamilton-Project
-* Zac: https://github.com/zme1/toscana
-* Stacey: https://github.com/setriplette/golden_age
 
 First assignments; assignment for next week
 * Assignments may include identifying and responding to readings on particular methods and practices with the group. 
