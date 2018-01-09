@@ -9,6 +9,7 @@ This is a course organized to suit the needs of coders experienced in the XML fa
 * Audrey H and Bri F: https://github.com/ahunker/Hamilton-Project
 * Zac: https://github.com/zme1/toscana
 * Stacey: https://github.com/setriplette/golden_age
+* Nicole: https://github.com/nlottig94/Dickinson
 ### Organization
 **Instructor**: Elisa Beshero-Bondar
 **Contact info**: E-mail: ebb8 at pitt.edu; GitHub: ebeshero 
