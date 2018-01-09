@@ -33,6 +33,10 @@ Students are evaluated on the basis of the following components:
    * technologies and methods to learn this semester
 * Assess: What common needs do we see in our group?
 
+##### Available Project Repos:
+Audrey and Bri: https://github.com/ahunker/Hamilton-Project
+Zac: https://github.com/zme1/toscana
+
 First assignments; assignment for next week
 * Assignments may include identifying and responding to readings on particular methods and practices with the group. 
 
