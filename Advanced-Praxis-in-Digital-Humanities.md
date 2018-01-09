@@ -36,6 +36,7 @@ Students are evaluated on the basis of the following components:
 ##### Available Project Repos:
 * Audrey and Bri: https://github.com/ahunker/Hamilton-Project
 * Zac: https://github.com/zme1/toscana
+* Stacey: https://github.com/setriplette/golden_age
 
 First assignments; assignment for next week
 * Assignments may include identifying and responding to readings on particular methods and practices with the group. 
