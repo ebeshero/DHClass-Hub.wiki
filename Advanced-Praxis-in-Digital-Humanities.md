@@ -16,6 +16,7 @@ This is a course organized to suit the needs of coders experienced in the XML fa
 @ebeshero
 @nlottig94
 @zme1
+@setriplette
 
 ### Organization
 **Instructor**: Elisa Beshero-Bondar
