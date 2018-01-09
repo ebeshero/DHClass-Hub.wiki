@@ -6,7 +6,7 @@ scheduled either as independent study credit, or as Human 1050 or Socsci 1051
 This is a course organized to suit the needs of coders experienced in the XML family of languages with digital humanities projects they wish to pursue in connection with a small, actively supportive network of ongoing learners and teachers. 
 
 ### Available Project Repos:
-* Audrey and Bri: https://github.com/ahunker/Hamilton-Project
+* Audrey H and Bri F: https://github.com/ahunker/Hamilton-Project
 * Zac: https://github.com/zme1/toscana
 * Stacey: https://github.com/setriplette/golden_age
 ### Organization
