@@ -11,6 +11,7 @@ This is a course organized to suit the needs of coders experienced in the XML fa
 * Stacey: https://github.com/setriplette/golden_age
 * Nicole: https://github.com/nlottig94/Dickinson
 * Jon: https://github.com/jonhoranic/theGraveyard
+* Melissa: https://github.com/MKlamer/Dissertation
 
 ### GitHub Usernames
 @ebeshero
