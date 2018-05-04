@@ -14,6 +14,7 @@
 *Possibly helpful*: * Google Doc Worksheet: [conceptual modelling of TEI for your project](https://docs.google.com/spreadsheets/d/1Tc62iN7zeIax3cgcvd0FeydxKqYZ72PLAwTKWMdflsA/edit#gid=0) (save a copy to work on this in your own space)
 
 ### Examples from Our Course Projects:
+* [Akira ODD](https://github.com/Pomilui/Akira_Page/blob/master/ODD/AkiraODD.odd) *features Schematron constraint*
 * [Hamilton ODD](https://github.com/ahunker/Hamilton-Project/tree/master/ODD)
 * [Lope de Vega ODD](https://github.com/setriplette/golden_age/tree/master/ODD)
 * [Graveyard ODD](https://github.com/jonhoranic/theGraveyard/tree/master/ODD)
