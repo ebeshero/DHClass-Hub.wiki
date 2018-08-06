@@ -18,4 +18,4 @@
 * [Hamilton ODD](https://github.com/ahunker/Hamilton-Project/tree/master/ODD)
 * [Lope de Vega ODD](https://github.com/setriplette/golden_age/tree/master/ODD)
 * [Graveyard ODD](https://github.com/jonhoranic/theGraveyard/tree/master/ODD)
-* [Eldritch ODD](https://github.com/PPH3/Eldritch/tree/master/ODD)
+* [Eldritch ODD](https://github.com/PPH3/Eldritch/tree/master/ODD) *features Schematron constraint*
