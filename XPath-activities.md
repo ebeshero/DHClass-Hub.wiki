@@ -39,7 +39,28 @@ You can "pull" data from a sequence based on its position:
 
 ### Working with XML trees: 
 Switch to oXygen. Open URL: <http://digitalmitford.org/si.xml>
+* Look at the div elements in the site index (`//div`). Notice how this returns a sequence. 
+What attribute on this element can tell you how the document is organized? Write an XPath that isolates these attribute values.
+* `//div/listPerson` How many? 
+* Return a count: `count(//div/listPerson)`  or `//div/listPerson => count()`  (using the arrow operator)
+* `//listPerson/person`  how many?
+* Let's try and find the last person listed in the Site index. Does this work?
+`//listPerson/person[last()]` 
+(Why did this return six results? How do we get *one* result? What's the *very last* node in an XML document? How do we understand sequences?
 
+### Predicates and how to nest them:
+* `//div[@type='historical_people']`
+* Find all the women in the list of historical people: 
+`//div[@type='historical_people']//person[@sex='f']`
+* Notice: Person elements contain birth elements: Take a look at them with XPath. 
+
+* Nested predicates: Find all the people whose birth element is coded with a placeName inside
+
+* Nested predicates using attributes: This shows us birth elements that have a `@notBefore` attribute, a handy TEI attribute for when we're not sure of a precise date! 
+```
+//div[@type='historical_people']//person/birth[@notBefore]
+```
+* How many females have a birth element coded with @notBefore?
 
 Resource: DHSI XPath class materials: https://ebeshero.github.io/UpTransformation/schedule.html 
 
