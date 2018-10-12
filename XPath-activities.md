@@ -47,6 +47,7 @@ What attribute on this element can tell you how the document is organized? Write
 * Let's try and find the last person listed in the Site index. Does this work?
 `//listPerson/person[last()]` 
 (Why did this return six results? How do we get *one* result? What's the *very last* node in an XML document? How do we understand sequences?
+`(//listPerson/person)[last()]`
 
 ### Predicates and how to nest them:
 * `//div[@type='historical_people']`
