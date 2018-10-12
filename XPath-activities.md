@@ -24,6 +24,20 @@ Arithmetic operations:
 `4 div 2`, `5 mod 2`
 
 ### Sequences and Position: 
+All XPath expressions return a **sequence**. Sequences may contain **XML nodes** (elements, attributes, etc.), **atomic values** (strings, numbers, etc.), or both. A sequence of one item is nonetheless a sequence, as is an empty sequence. Nested sequences are automatically flattened. So here are some atomic values, expressed in different ways to make a sequence of one, or a sequence of multiples. Plug these in and take a look at the results (what's the difference)?
+```
+"eat breakfast, write code, go to class",
+"eat breakfast", "write code", "go to class",
+("eat breakfast", "write code",  "go to class"),
+```
+You can "pull" data from a sequence based on its position: 
+```
+("eat breakfast", "write code", "go to class")[last()],
+("eat breakfast", "write code", "go to class")[1],
+("eat breakfast", "write code",  ("go to class", "eat lunch")[position() = 1])[last()]
+```
+
+### Working with XML trees: 
 Switch to oXygen. Open URL: <http://digitalmitford.org/si.xml>
 
 
