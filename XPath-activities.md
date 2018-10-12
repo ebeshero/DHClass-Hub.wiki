@@ -20,6 +20,7 @@ current-dateTime() => format-dateTime('[h].[m01][Pn] on [FNn], [D1o] [MNn]'),
 These are "library functions" in XPath (and lots of programming languages have functions like these to do basic tasks.)
 You can also type things like `2 + 2` (try it). 
 Arithmetic operations: 
+
 `4 div 2`, `5 mod 2`
 
 ### Sequences and Position: 
