@@ -22,6 +22,7 @@ You can also type things like `2 + 2` (try it).
 Arithmetic operations: 
 
 `4 div 2`, `5 mod 2`
+`code goes here and this <preserves my syntax without reformatting>`
 
 ### Sequences and Position: 
 All XPath expressions return a **sequence**. Sequences may contain **XML nodes** (elements, attributes, etc.), **atomic values** (strings, numbers, etc.), or both. A sequence of one item is nonetheless a sequence, as is an empty sequence. Nested sequences are automatically flattened. So here are some atomic values, expressed in different ways to make a sequence of one, or a sequence of multiples. Plug these in and take a look at the results (what's the difference)?
