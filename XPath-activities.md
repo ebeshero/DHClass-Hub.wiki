@@ -64,7 +64,7 @@ What attribute on this element can tell you how the document is organized? Write
 ```
 * How many females have a birth element coded with @notBefore that also contain a placeName?
 
-```//div[@type='historical_people']//person[@sex="f"][birth[@notBefore][placeName]```
+```//div[@type='historical_people']//person[@sex="f"][birth[@notBefore][placeName]]```
 
 * Here's what the XML for one of these entries looks like:
 ```
