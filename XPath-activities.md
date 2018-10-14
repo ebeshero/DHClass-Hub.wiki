@@ -62,7 +62,39 @@ What attribute on this element can tell you how the document is organized? Write
 ```
 //div[@type='historical_people']//person/birth[@notBefore]
 ```
-* How many females have a birth element coded with @notBefore?
+* How many females have a birth element coded with @notBefore that also contain a placeName?
+
+```//div[@type='historical_people']//person[@sex="f"][birth[@notBefore][placeName]```
+
+* Here's what the XML for one of these entries looks like:
+`<person xml:id="Webb_Jane" sex="f">
+                  <persName>
+                     <surname type="paternal">Webb</surname>
+                     <forename>Jane</forename>
+                     <forename>Eleanor</forename>
+                  </persName>
+                  <persName>Jane Eleanor Webb</persName>
+                  <birth notBefore="1797-03-03">
+                     <placeName>Wokingham, Berkshire, England</placeName>
+                  </birth>
+                  <death when="1851-03-24">
+                     <placeName>Sandgate, Kent, England</placeName>
+                  </death>
+                  <note resp="#scw #lmw">Friend of <persName ref="#MRM">Mary Russell
+                        Mitford</persName>. Jane Webb was born about 1795, the daughter of James
+                     Webb, Esq., and Jane Elizabeth Ogbourn. Baptized on <date when="1797-03-03">March 3, 1797</date> in Wokingham, Berkshire. Sister of <persName ref="#Webb_Eliza">Elizabeth</persName> (called "Eliza") and Mary Elizabeth
+                     Webb and niece of <persName ref="#Webb_Mary_elder">the elder Mary Webb, "Aunt
+                        Mary"</persName>. In <bibl corresp="#Needham_PapersRCL">
+                        <persName ref="#Needham_Francis">Needham</persName>’s papers</bibl>, he
+                     notes from the <title>Berkshire Directory</title>that she lived on
+                        <placeName>Broad street</placeName>, presumably in Wokingham, Berkshire. She
+                     married Henry Walters, Esq., a land-surveyor and amateur antiquarian, and they
+                     lived at The Willows, near Windsor, Berkshire, according to census and other
+                     period records. Their date of marriage is unknown, but is likely between 1822
+                     and 1832, based on her father’s 1822 will and 1831 census records. She died on
+                     March 24, 1851 at Sandgate, Kent. More research needed.</note>
+               </person>
+`
 
 Resource: DHSI XPath class materials: https://ebeshero.github.io/UpTransformation/schedule.html 
 
