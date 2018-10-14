@@ -67,7 +67,8 @@ What attribute on this element can tell you how the document is organized? Write
 ```//div[@type='historical_people']//person[@sex="f"][birth[@notBefore][placeName]```
 
 * Here's what the XML for one of these entries looks like:
-```<person xml:id="Webb_Jane" sex="f">
+```
+<person xml:id="Webb_Jane" sex="f">
                   <persName>
                      <surname type="paternal">Webb</surname>
                      <forename>Jane</forename>
