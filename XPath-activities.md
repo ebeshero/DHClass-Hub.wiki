@@ -67,7 +67,7 @@ What attribute on this element can tell you how the document is organized? Write
 ```//div[@type='historical_people']//person[@sex="f"][birth[@notBefore][placeName]```
 
 * Here's what the XML for one of these entries looks like:
-`<person xml:id="Webb_Jane" sex="f">
+```<person xml:id="Webb_Jane" sex="f">
                   <persName>
                      <surname type="paternal">Webb</surname>
                      <forename>Jane</forename>
@@ -94,7 +94,7 @@ What attribute on this element can tell you how the document is organized? Write
                      and 1832, based on her father’s 1822 will and 1831 census records. She died on
                      March 24, 1851 at Sandgate, Kent. More research needed.</note>
                </person>
-`
+```
 
 Resource: DHSI XPath class materials: https://ebeshero.github.io/UpTransformation/schedule.html 
 
