@@ -1,5 +1,5 @@
 ## Simple Map `!`
-Takes the results of a multiple sequence and maps them one-to-one to the results of a function that accepts multiple sequence input. 
+Takes the results of a multiple sequence and maps them one-to-one to a function that accepts multiple sequence input. 
 Examples: `//* ! name(.)`
 This yields the same results as setting the name() function at the end of the XPath expression: 
 `//*/name()`
