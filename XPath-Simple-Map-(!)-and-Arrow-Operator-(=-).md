@@ -1,8 +1,11 @@
 ## Simple Map `!`
 Takes the results of a multiple sequence and maps them one-to-one to the results of a function that accepts multiple sequence input. 
-Example: `//* ! name(.)`
+Examples: `//* ! name(.)`
 This is yields the same results as setting the name() function at the end of the XPath expression: 
 `//*/name()`
+
+`//placeName ! normalize-space(.)`
+Notice how this function works, by comparing it to the results of `//placeName` in the Georg Forster file. 
 You can use simple map whenever you're applying a function that works in a one-to-one (or one-by-one) relationship over your sequence.
 
 ## Arrow Operator (or collator): `=>`
@@ -14,6 +17,16 @@ Examples:
 
 `//placeName => distinct-values() => count()` same as `count(distinct-values(//placeName))`
 
-Simple map and the arrow operator were introduced to increase the legibility of complex XPath expressions. 
+## Combining simple map and arrow operator
+Sometimes you need to process an XPath sequence one result at a time, and then process the whole sequence to return a calculation. If you're combining these, you'd start with a simple map before using the arrow operator. Here's an example:
+
+`//placeName ! normalize-space(.) => distinct-values()`
+ 
+Compare the results of this to:
+`//placeName => distinct-values()` 
+
+Which of these is more accurate? 
+
+Simple map and the arrow operator were introduced to improve the legibility of complex XPath expressions. 
 
 
