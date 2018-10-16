@@ -28,7 +28,7 @@ Compare the results of this to:
 Which of these expressions yields a more accurate result? 
 
 ## Using the arrow operator in predicates `[ ]`
-You can use these in predicates where appropriate. Say you're looking for the last paragraph in the Forster file that contains more than 1 descendant placeName: 
+You can use the arrow operator in predicates where appropriate. Say you're looking for the last paragraph in the Forster file that contains more than 1 descendant placeName: 
 
 Step 1: Find the paragraphs that have descendant placeName elements: 
 ```
@@ -45,6 +45,6 @@ Step 3: Walk the whole tree and get the very last of these in the sequence:
 (//p[descendant::placeName => count() gt 2])[last()]
 ```
 
-Simple map and the arrow operator were introduced to improve the legibility of complex XPath expressions. 
+Simple map and the arrow operator were introduced to improve the legibility of complex XPath expressions. If you find yourself getting tangled up in parentheses and square brackets and can't easily edit your code, try rewriting it with the simple map and arrow operators as detanglers!  
 
 
