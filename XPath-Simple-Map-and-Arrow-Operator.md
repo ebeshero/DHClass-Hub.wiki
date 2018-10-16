@@ -27,7 +27,7 @@ Compare the results of this to:
 
 Which of these expressions yields a more accurate result? 
 
-## Using in predicates `[ ]`
+## Using the arrow operator in predicates `[ ]`
 You can use these in predicates where appropriate. Say you're looking for the last paragraph in the Forster file that contains more than 1 descendant placeName: 
 
 Step 1: find the paragraphs that have descendant placeName elements: 
