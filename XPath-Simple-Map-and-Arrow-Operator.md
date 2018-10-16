@@ -27,6 +27,24 @@ Compare the results of this to:
 
 Which of these expressions yields a more accurate result? 
 
+## Using in predicates `[ ]`
+You can use these in predicates where appropriate. Say you're looking for the last paragraph in the Forster file that contains more than 1 descendant placeName: 
+
+Step 1: find the paragraphs that have descendant placeName elements: 
+```
+//p[descendant::placeName]
+```
+Step 2: limit to the paragraphs where the count of those placeName elements is greater than 1
+
+```
+//p[descendant::placeName => count() gt 2]
+```
+
+Step 3: Walk the whole tree and get the very last of these in the sequence:
+```
+(//p[descendant::placeName => count() gt 2])[last()]
+```
+
 Simple map and the arrow operator were introduced to improve the legibility of complex XPath expressions. 
 
 
