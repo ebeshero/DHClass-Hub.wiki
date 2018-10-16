@@ -30,11 +30,11 @@ Which of these expressions yields a more accurate result?
 ## Using the arrow operator in predicates `[ ]`
 You can use these in predicates where appropriate. Say you're looking for the last paragraph in the Forster file that contains more than 1 descendant placeName: 
 
-Step 1: find the paragraphs that have descendant placeName elements: 
+Step 1: Find the paragraphs that have descendant placeName elements: 
 ```
 //p[descendant::placeName]
 ```
-Step 2: limit to the paragraphs where the count of those placeName elements is greater than 1
+Step 2: Limit to the paragraphs where the count of those placeName elements is greater than 2
 
 ```
 //p[descendant::placeName => count() gt 2]
