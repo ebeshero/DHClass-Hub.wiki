@@ -25,7 +25,7 @@ Sometimes you need to process an XPath sequence one result at a time, and then p
 Compare the results of this to:
 `//placeName => distinct-values()` 
 
-Which of these is more accurate? 
+Which of these expressions yields a more accurate result? 
 
 Simple map and the arrow operator were introduced to improve the legibility of complex XPath expressions. 
 
