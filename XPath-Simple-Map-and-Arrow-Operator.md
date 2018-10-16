@@ -18,7 +18,7 @@ Examples:
 `//placeName => distinct-values() => count()` same as `count(distinct-values(//placeName))`
 
 ## Combining simple map and arrow operator
-Sometimes you need to process an XPath sequence one result at a time, and then process the whole sequence to return a calculation. If you're combining these, you'd start with a simple map before using the arrow operator. Here's an example:
+Sometimes you need to process an XPath sequence one result at a time, and then process the whole sequence to return a calculation. If you're combining these, you'd start with a simple map before using the arrow operator. Here's an example to try on the Georg Forster voyage file:
 
 `//placeName ! normalize-space(.) => distinct-values()`
  
