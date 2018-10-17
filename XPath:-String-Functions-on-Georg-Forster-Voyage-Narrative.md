@@ -7,6 +7,8 @@ Find all the date elements that contain a literal square bracket character: `[`
 ```
 _The contains() function always requires two arguments. The second argument should be literal characters or a Regex expression and is contained by quotes `""` or `''`._
 
+***
+
 **`matches(., ' ')`**: (regex patterns, which may also include literal text)
 Find all the date elements that contain 4 digits together (like a 4-digit year)
 ```
@@ -17,6 +19,8 @@ Find all the persName elements that start with a lower-case letter (note how car
 //persName[matches(.,"^[a-z]")]
 ```
 
+***
+
 **`normalize-space()`**: (remove extra white space from output in reading nodes)
 ```
 //persName[matches(.,"^[a-z]")] ! normalize-space()
@@ -26,13 +30,20 @@ or
 normalize-space(//persName[matches(.,"^[a-z]")])
 ```
 
+***
+
 **`substring-before()`**: (retrieves just a piece that comes before a literal string of text)
 Find all the persName elements that contain an `'s`, and then return the substring-before it: 
 
 ```
 //persName[contains(.,"'s")] ! normalize-space()
 ```
+
+***
+
 **`substring-after()`**: (like the above, but retrieves a piece that comes just *after* a literal string)
+
+***
 
 **`tokenize()`**: (breaks apart a string into pieces based on a regex. We often use this with a position() function to grab just the piece we want): 
 Take the longitude readings in Forster, normalize spaces. Then tokenize on a white space of any kind, and take the SECOND token, then filter to return ONLY the tokens that hold one or more digits: 
