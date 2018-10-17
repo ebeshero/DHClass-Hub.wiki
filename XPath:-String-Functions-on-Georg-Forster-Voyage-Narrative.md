@@ -56,7 +56,7 @@ Take the longitude readings in Forster, normalize spaces. Then tokenize on a whi
 **`lower-case()` and `upper-case`: (takes a string and converts it to all upper-case or all lower-case)
 Lower-case all the latitude readings in Forster:
 ```
-
+//placeName ! normalize-space() ! upper-case(.)
 ```
 
 ### Bundling strings together: 
@@ -78,7 +78,7 @@ Patch together the first persName and the first placeName in each paragraph that
 ```  
 or  
 ```
-//p[placeName and persName] !normalize-space(concat('first place: ', placeName[1], ' first person: ', persName[1]))
+//p[placeName and persName] ! normalize-space(concat('first place: ', placeName[1], ' first person: ', persName[1]))
 ```
 
 More Reading/Reference/Examples:
