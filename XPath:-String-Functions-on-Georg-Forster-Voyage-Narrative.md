@@ -19,7 +19,7 @@ Find all the persName elements that start with a lower-case letter (note how car
 
 **`normalize-space()`**: (remove extra white space from output in reading nodes)
 ```
-
+//persName[matches(.,"^[a-z]")] ! normalize-space()
 ```
 
 **`substring-before()`**: (retrieves just a piece that comes before a literal string of text)
