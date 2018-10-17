@@ -3,7 +3,7 @@ In the Georg Forster file, let's find/do the following:
 **`contains(., ' ')`**: (literal text searches only) 
 Find all the date elements that contain a literal square bracket character: `[`
 ```
-//date[contains(.,"[")]
+//date[contains(.,"[")]       <-(haystack, needle) (where yer looking, what yer looking for)
 ```
 _The contains() function always requires two arguments. The second argument should be literal characters or a Regex expression and is contained by quotes `""` or `''`._
 
