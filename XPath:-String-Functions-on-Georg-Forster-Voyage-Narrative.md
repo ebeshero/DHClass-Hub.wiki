@@ -37,7 +37,6 @@ Take the longitude readings in Forster, normalize spaces. Then tokenize on a whi
 
 ```
 
-```
 **`lower-case()` and `upper-case`: (takes a string and converts it to all upper-case or all lower-case)
 Lower-case all the latitude readings in Forster:
 ```
