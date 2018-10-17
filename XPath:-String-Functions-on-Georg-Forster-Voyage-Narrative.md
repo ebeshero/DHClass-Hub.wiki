@@ -65,7 +65,10 @@ String together all the placeNames in the document. Maybe let's normalize the sp
 ```
 string-join(//placeName ! normalize-space(), ", ")
 ```
-
+or
+```
+//placeName => string-join("! ")
+```
 ***
 
 **`concat()` (joins together **specific** results in a one-to-one way, as many arguments as you have single pieces to put together)
