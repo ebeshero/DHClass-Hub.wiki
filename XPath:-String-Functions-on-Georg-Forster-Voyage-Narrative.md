@@ -5,7 +5,7 @@ Find all the date elements that contain a literal square bracket character: `[`
 ```
 //date[contains(.,"[")]       <-(haystack, needle) (where yer looking, what yer looking for)
 ```
-_The contains() function always requires two arguments. The second argument should be literal characters or a Regex expression and is contained by quotes `""` or `''`._
+_The contains() function always requires two arguments in the . The second argument should be literal characters or a Regex expression and is contained by quotes `""` or `''`._
 
 ***
 
@@ -36,7 +36,7 @@ normalize-space(//persName[matches(.,"^[a-z]")])
 Find all the persName elements that contain an `'s`, and then return the substring-before it: 
 
 ```
-substring-before(.,"'s") ! normalize-space()
+[contains(.,"'s")] ! substring-before(.,"'s") ! normalize-space() => 
 ```
 
 ***
