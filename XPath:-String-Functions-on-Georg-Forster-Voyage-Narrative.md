@@ -3,9 +3,9 @@ In the Georg Forster file, let's find/do the following:
 **`contains(., ' ')`**: (literal text searches only) 
 Find all the date elements that contain a literal square bracket character: `[`
 ```
-//date[contains(.,"[")]       <-(haystack, needle) (where yer looking, what yer looking for)
+//date[contains(.,"[")]
 ```
-_The contains() function always requires two arguments in the . The second argument should be literal characters or a Regex expression and is contained by quotes `""` or `''`._
+_The contains() function always requires two arguments in the format haystack, needle (where you're looking, what you're looking for). The second argument should be literal characters or a Regex expression and is contained by quotes `""` or `''`._
 
 ***
 
@@ -50,6 +50,8 @@ Take the longitude readings in Forster, normalize spaces. Then tokenize on a whi
 ```
 //geo[@select='lon'] ! normalize-space() ! tokenize(., "\s")
 ```
+
+***
 
 **`lower-case()` and `upper-case`: (takes a string and converts it to all upper-case or all lower-case)
 Lower-case all the latitude readings in Forster:
