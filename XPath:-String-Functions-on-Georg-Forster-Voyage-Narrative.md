@@ -18,5 +18,35 @@ Find all the persName elements that start with a lower-case letter (note how car
 
 ```
 
+**`normalize-space()`**: (remove extra white space from output in reading nodes)
+```
 
-For more detailed discussion of XPath string functions, see https://github.com/ebeshero/DHClass-Hub/wiki/XPath:-Functions-with-Strings
+```
+
+**`substring-before()`**: (retrieves just a piece that comes before a literal string of text)
+Find all the persName elements that contain an `'s`, and then return the substring-before it: 
+
+```
+
+```
+**`substring-after()`**: (like the above, but retrieves a piece that comes just *after* a literal string)
+
+**`tokenize()`**: (breaks apart a string into pieces based on a regex. We often use this with a position() function to grab just the piece we want): 
+Take the longitude readings in Forster, normalize spaces. Then tokenize on a white space of any kind, and take the SECOND token, then filter to return ONLY the tokens that hold one or more digits: 
+```
+
+```
+
+```
+**`lower-case()` and `upper-case`: (takes a string and converts it to all upper-case or all lower-case)
+Lower-case all the latitude readings in Forster:
+```
+
+```
+### Bundling strings together: 
+**`string-join()` and `concat()`**
+
+
+More Reading/Reference/Examples:
+* For more detailed discussion of XPath string functions, see our extended wiki on [XPath Functions with Strings] (https://github.com/ebeshero/DHClass-Hub/wiki/XPath:-Functions-with-Strings) 
+* Quick go-to guide on XPath Functions: [Xpath Functions We Use Most](http://dh.obdurodon.org/functions.xhtml)
