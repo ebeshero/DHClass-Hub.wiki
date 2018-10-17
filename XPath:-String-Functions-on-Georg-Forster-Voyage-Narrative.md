@@ -36,7 +36,7 @@ normalize-space(//persName[matches(.,"^[a-z]")])
 Find all the persName elements that contain an `'s`, and then return the substring-before it: 
 
 ```
-[contains(.,"'s")] ! substring-before(.,"'s") ! normalize-space() => 
+//persName[contains(.,"'s")] ! substring-before(.,"'s") ! normalize-space() => distinct-values()
 ```
 
 ***
