@@ -30,7 +30,7 @@ normalize-space(//persName[matches(.,"^[a-z]")])
 Find all the persName elements that contain an `'s`, and then return the substring-before it: 
 
 ```
-//persName[contains(.,"'s")]
+//persName[contains(.,"'s")] ! normalize-space()
 ```
 **`substring-after()`**: (like the above, but retrieves a piece that comes just *after* a literal string)
 
