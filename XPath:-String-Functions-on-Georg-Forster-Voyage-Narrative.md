@@ -74,8 +74,7 @@ or
 **`concat()` (joins together **specific** results in a one-to-one way, as many arguments as you have single pieces to put together)
 Patch together the first persName and the first placeName in each paragraph that has these. 
 ```
-//p[placeName and persName] ! 
-concat('first place: ', placeName[1], ' first person: ', persName[1])
+//p[placeName and persName] ! concat('first place: ', placeName[1], ' first person: ', persName[1]) ! normalize-space()
 ```
 
 More Reading/Reference/Examples:
