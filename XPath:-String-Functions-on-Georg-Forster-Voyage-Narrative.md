@@ -48,7 +48,7 @@ Find all the persName elements that contain an `'s`, and then return the substri
 **`tokenize()`**: (breaks apart a string into pieces based on a regex. We often use this with a position() function to grab just the piece we want): 
 Take the longitude readings in Forster, normalize spaces. Then tokenize on a white space of any kind, and take the SECOND token, then filter to return ONLY the tokens that hold one or more digits: 
 ```
-
+//geo[@select='lon'] ! normalize-space() ! tokenize(., "\s")
 ```
 
 **`lower-case()` and `upper-case`: (takes a string and converts it to all upper-case or all lower-case)
