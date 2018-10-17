@@ -5,16 +5,16 @@ Find all the date elements that contain a literal square bracket character: `[`
 ```
 //date[contains(.,"[")]
 ```
-_The contains() function always requires two arguments. The second argument should be literal and contained by quotes `""` or `''`._
+_The contains() function always requires two arguments. The second argument should be literal characters or a Regex expression and is contained by quotes `""` or `''`._
 
 **`matches(., ' ')`**: (regex patterns, which may also include literal text)
 Find all the date elements that contain 4 digits together (like a 4-digit year)
 ```
-date[matches(.,"\d{4}")]
+//date[matches(.,"\d{4}")]
 ```
 Find all the persName elements that start with a lower-case letter (note how caret and dollar-sign work in XML nodes):
 ```
-
+//persName[matches(.,"^[a-z]")]
 ```
 
 **`normalize-space()`**: (remove extra white space from output in reading nodes)
