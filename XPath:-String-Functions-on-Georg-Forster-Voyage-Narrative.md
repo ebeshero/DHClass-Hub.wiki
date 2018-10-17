@@ -75,6 +75,10 @@ or
 Patch together the first persName and the first placeName in each paragraph that has these. 
 ```
 //p[placeName and persName] ! concat('first place: ', placeName[1], ' first person: ', persName[1]) ! normalize-space()
+```  
+or  
+```
+//p[placeName and persName] !normalize-space(concat('first place: ', placeName[1], ' first person: ', persName[1]))
 ```
 
 More Reading/Reference/Examples:
