@@ -5,7 +5,7 @@ Find all the date elements that contain a literal square bracket character: `[`
 ```
 //date[contains(.,"[")]
 ```
-_The contains() function always requires two arguments. The second argument should be literal and contained by quotes `""`._
+_The contains() function always requires two arguments. The second argument should be literal and contained by quotes `""` or `''`._
 
 **`matches(., ' ')`**: (regex patterns, which may also include literal text)
 Find all the date elements that contain 4 digits together (like a 4-digit year)
