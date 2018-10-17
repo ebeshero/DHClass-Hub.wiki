@@ -44,8 +44,16 @@ Lower-case all the latitude readings in Forster:
 ```
 
 ### Bundling strings together: 
-**`string-join()` and `concat()`**
+**`string-join()` (joins together a multiple sequence of strings with a separator)
+String together all the placeNames in the document. Maybe let's normalize the spaces, first.
+```
 
+```
+**`concat()` (joins together **specific** results in a one-to-one way, as many arguments as you have single pieces to put together)
+Patch together the first persName and the first placeName in each paragraph that has these. 
+```
+//p[placeName and persName] ! concat('first place: ', placeName[1], ' first person: ', persName[1])
+```
 
 More Reading/Reference/Examples:
 * For more detailed discussion of XPath string functions, see our extended wiki on [XPath Functions with Strings] (https://github.com/ebeshero/DHClass-Hub/wiki/XPath:-Functions-with-Strings) 
