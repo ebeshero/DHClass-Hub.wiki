@@ -67,7 +67,7 @@ string-join(//placeName ! normalize-space(), ", ")
 ```
 or
 ```
-//placeName !normalize-space() =>string-join (", ")
+//placeName ! normalize-space() => string-join(", ")
 ```
 ***
 
