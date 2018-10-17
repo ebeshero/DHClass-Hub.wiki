@@ -10,7 +10,7 @@ _The contains() function always requires two arguments. The second argument shou
 **`matches(., ' ')`**: (regex patterns, which may also include literal text)
 Find all the date elements that contain 4 digits together (like a 4-digit year)
 ```
-
+date[matches(.,"\d{4}")]
 ```
 Find all the persName elements that start with a lower-case letter (note how caret and dollar-sign work in XML nodes):
 ```
