@@ -18,15 +18,18 @@ Have you done the following?
 
 ### Writing XSLT
 * For an Identity Transformation stylesheet in version 3.0, set this self-closing element, as the first child of the XSLT root element:
+
 ```
- <xsl:mode on-no-match="shallow-copy"/>
+<xsl:mode on-no-match="shallow-copy"/>
 ```
 * Elements in XSLT usually create **templates** that **match** onto elements in the source XML. A template matches an **XPath pattern** (just exactly like the Schematron rule context). This is the name of a sequence of XML nodes that can appear anywhere in the XML hierarchy.
+
 ```
 <xsl:template match="p">
 
 </xsl:template>
 ```
+
 XSL Templates nearly always open and close. **What happens if there is nothing inside?** Run the code to see what happens. To run, hit the blue arrow over on the right (which means "run to end"). The big blue button in the middle is usually okay, too. Inspect the output: what happened? Why did it happen?
 
 ### Consuming the match:
@@ -51,6 +54,7 @@ What happens, and why? **Consuming** the match means XSLT has devoured the eleme
   </p>
 </xsl:template>
 ```
+
 NOTICE--we lost an attribute value! This was our `@n` attribute holding paragraph numbers! PUT THEM BACK with an Attribute Value Template:
 
 ```
