@@ -16,7 +16,25 @@ Have you done the following?
     * On the XSLT stylesheet, set the version number to 3.0 (we're using the latest features for this Identity transformation).   
     * Open our Georg Forster XML file (linked from XSLT Ex 1. This is our source file that we'll be changing.
 
-   
+### Writing XSLT
+* For an Identity Transformation stylesheet in version 3.0, set this self-closing element, as the first child of the XSLT root element:
+```
+ <xsl:mode on-no-match="shallow-copy"/>
+```
+* Elements in XSLT usually create **templates** that **match** onto elements in the source XML. A template matches an **XPath pattern** (just exactly like the Schematron rule context). This is the name of a sequence of XML nodes that can appear anywhere in the XML hierarchy.
+```
+<xsl:template match="p">
+
+</xsl:template>
+```
+XSL Templates nearly always open and close. **What happens if there is nothing inside?** Run the code to see what happens. To run, hit the blue arrow over on the right (which means "run to end"). The big blue button in the middle is usually okay, too. Inspect the output: what happened? Why did it happen?
+
+### Consuming the match:
+Template rules basically match on an element and **consume** it--as in **devour** or **ingest**. 
+* The usual code we put inside a template match element is an element that **applies templates**: It looks for other template rules to run on this element's children and children's children. . If it doesn't find them, it falls back on XSLT's default behavior, which is to spit out plain text. Because we're running in <xsl:mode on-no-match="shallow copy">, this LITERALLY means that when there are NO template rules present, 
+
+
+
 
 
 
