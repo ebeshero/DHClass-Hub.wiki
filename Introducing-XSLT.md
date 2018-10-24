@@ -31,7 +31,26 @@ XSL Templates nearly always open and close. **What happens if there is nothing i
 
 ### Consuming the match:
 Template rules basically match on an element and **consume** it--as in **devour** or **ingest**. 
-* The usual code we put inside a template match element is an element that **applies templates**: It looks for other template rules to run on this element's children and children's children. . If it doesn't find them, it falls back on XSLT's default behavior, which is to spit out plain text. Because we're running in <xsl:mode on-no-match="shallow copy">, this LITERALLY means that when there are NO template rules present, 
+* The usual code we put inside a template match element is an element that **applies templates**: It looks for other template rules to run on this element's children and children's children. . If it doesn't find them, it falls back on XSLT's default behavior, which is to spit out plain text. Because we're running in <xsl:mode on-no-match="shallow copy">, this LITERALLY means that when there are NO template rules present, any child node is to be copied from the source document.
+
+* Look at what happens when you do this:
+
+```
+<xsl:template match="p">
+    <xsl:apply-templates/>
+</xsl:template>
+```
+What happens, and why? **Consuming** the match means XSLT has devoured the element tags and sent the child nodes (text and descendant elements) off to be processed by whatever OTHER template rules or modes are present in the XSLT. 
+
+* TO CHANGE something about the paragraph elements, but leave the element in place, PUT IT BACK:
+
+<xsl:template match="p">
+  <p> 
+     <xsl:apply-templates/>
+  </p>
+</xsl:template>
+
+
 
 
 
