@@ -63,9 +63,7 @@ NOTICE--we lost an attribute value! This was our `@n` attribute holding paragrap
 What happens if you forget the curly braces? (Remove them and run the code to see.) 
 
 What if there weren't an `@n` to number the paragraphs in the first place? How did we do the auto-numbering?
-The answer is, we used an XPath function that *counts the preceding `<p>` elements and adds one more to it.* We used the preceding:: axis because our paragraphs are at multiple levels of the XML hierarchy (some are children of the <div type="book">, and some are children of <div type="chapter">, some are children of <note> elements). It doesn't matter where the `<p>` elements are in the tree. The XSLT template match will find them wherever they are. Anything INSIDE the template rule is expressed as a **literal XPath** from the point of view of the template match element. So you count nodes on the preceding:: axis *from the point of view of the current <p> being processed*. Try it. 
-
-
+The answer is, we used an XPath function that *counts the preceding `<p>` elements and adds one more to it.* We used the preceding:: axis because our paragraphs are at multiple levels of the XML hierarchy (some are children of the <div type="book">, and some are children of <div type="chapter">, some are children of <note> elements). It doesn't matter where the `<p>` elements are in the tree. The XSLT template match will find them wherever they are. Anything INSIDE the template rule is expressed as a **literal XPath** from the point of view of the template match element. So you count nodes on the preceding:: axis *from the point of view of the current <p> being processed*. Try it!
 
 
 
