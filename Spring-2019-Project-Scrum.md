@@ -24,10 +24,11 @@ Project Listings and Sign up
    * Proposed by ND
 # 7 Days to Die update logs
    * Proposed by DD
-
+   * DD (1)
 # Studying Football Games
    * proposed by AN
 # Bloodborne Lore
   * Proposed by FK
+  * DD (2)
 # Floyd Universe
   * Proposed by SK
