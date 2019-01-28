@@ -12,9 +12,7 @@ Project Listings and Sign up
   * JG (2)
    * AC(2)
 *JF(1)
-# Washington Papers 
-   * proposed by KD
-   * KD (1)
+
 
 # Ulysses Project
    *  proposed by FC
@@ -27,8 +25,7 @@ Project Listings and Sign up
    * Ac (1)
     *AN (2)
     *SK(1)
-# First Crusade
-   * Proposed by BMT45
+
 
 # Tangerine Dream
    * Proposed by ND
@@ -36,18 +33,10 @@ Project Listings and Sign up
 * AMA (3)
 * FC (2)
 * ND (1)
-# 7 Days to Die update logs
-   * Proposed by DD
-   * DD (1)
-   * AN(1)
 
-# Studying Football Games
-   * proposed by AN
-   * AMA (2)
+
 # Bloodborne Lore
   * Proposed by FK
   * DD (2)
   * FK (1)
   * ND (2)
-# Floyd Universe
-  * Proposed by SK
