@@ -1,6 +1,10 @@
 Project Listings and Sign up
 
-#Project Title Here 
-A Study in Magic-JF
+# Banksy
+  * proposed by AA 
+ 
+# A Study in Magic 
+  * proposed by JF
 
-#Washington Papers - KD
+# Washington Papers 
+   * proposed by KD
