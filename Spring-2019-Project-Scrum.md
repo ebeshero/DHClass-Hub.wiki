@@ -11,3 +11,5 @@ Project Listings and Sign up
 
 # Ulysses Project
 *  proposed by FC
+# Pokemon Map
+   * Proposed by JG
