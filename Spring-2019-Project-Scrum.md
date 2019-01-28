@@ -6,7 +6,7 @@ Project Listings and Sign up
  
 # A Study in Magic 
   * proposed by JF
-  * 
+  * FK (2)
 
 # Washington Papers 
    * proposed by KD
@@ -30,5 +30,6 @@ Project Listings and Sign up
 # Bloodborne Lore
   * Proposed by FK
   * DD (2)
+  * FK (1)
 # Floyd Universe
   * Proposed by SK
