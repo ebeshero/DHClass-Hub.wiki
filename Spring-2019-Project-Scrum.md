@@ -11,11 +11,12 @@ Project Listings and Sign up
 
 # Washington Papers 
    * proposed by KD
-   * 
+   * KD (1)
 
 # Ulysses Project
    *  proposed by FC
    * BT (2)
+   * KD (2)
 # Pokemon Map
    * Proposed by JG
    * JG(1)
