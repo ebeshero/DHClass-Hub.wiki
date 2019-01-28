@@ -14,7 +14,7 @@ Project Listings and Sign up
 
 # Ulysses Project
    *  proposed by FC
-   * 
+   * BT (2)
 # Pokemon Map
    * Proposed by JG
 # First Crusade
@@ -22,6 +22,7 @@ Project Listings and Sign up
 
 # Tangerine Dream
    * Proposed by ND
+* BT (1)
 # 7 Days to Die update logs
    * Proposed by DD
    * DD (1)
