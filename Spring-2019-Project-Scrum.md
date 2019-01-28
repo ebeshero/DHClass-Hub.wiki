@@ -2,11 +2,12 @@ Project Listings and Sign up
 
 # Banksy
   * proposed by AA 
-   * 
+   * AMA (1)
  
 # A Study in Magic 
   * proposed by JF
   * FK (2)
+  * JG (2)
 
 # Washington Papers 
    * proposed by KD
@@ -17,17 +18,20 @@ Project Listings and Sign up
    * BT (2)
 # Pokemon Map
    * Proposed by JG
+   * JG(1)
 # First Crusade
    * Proposed by BMT45
 
 # Tangerine Dream
    * Proposed by ND
 * BT (1)
+* AMA (3)
 # 7 Days to Die update logs
    * Proposed by DD
    * DD (1)
 # Studying Football Games
    * proposed by AN
+   * AMA (2)
 # Bloodborne Lore
   * Proposed by FK
   * DD (2)
