@@ -20,3 +20,6 @@ Project Listings and Sign up
    * Proposed by ND
 # 7 Days to Die update logs
    * Proposed by DD
+
+# Studying Football Games
+   * proposed by AN
