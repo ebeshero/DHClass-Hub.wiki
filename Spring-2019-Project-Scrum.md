@@ -18,3 +18,5 @@ Project Listings and Sign up
 
 # Tangerine Dream
    * Proposed by ND
+# 7 Days to Die update logs
+   * Proposed by DD
