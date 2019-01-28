@@ -23,3 +23,5 @@ Project Listings and Sign up
 
 # Studying Football Games
    * proposed by AN
+# Bloodborne Lore
+  * Proposed by FK
