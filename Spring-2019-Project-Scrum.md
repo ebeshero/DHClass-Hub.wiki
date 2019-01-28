@@ -10,7 +10,7 @@ Project Listings and Sign up
    * proposed by KD
 
 # Ulysses Project
-*  proposed by FC
+   *  proposed by FC
 # Pokemon Map
    * Proposed by JG4
 # First Crusade
