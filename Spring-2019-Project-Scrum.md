@@ -12,7 +12,7 @@ Project Listings and Sign up
 # Ulysses Project
    *  proposed by FC
 # Pokemon Map
-   * Proposed by JG4
+   * Proposed by JG
 # First Crusade
    * Proposed by BMT45
 
