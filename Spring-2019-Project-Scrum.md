@@ -9,5 +9,8 @@ Project Listings and Sign up
 # Washington Papers 
    * proposed by KD
 
-# Ulysses Project
+#Ulysses Project
 *proposed by FC
+
+# Bloodborne Lore
+  * Proposed by FK
