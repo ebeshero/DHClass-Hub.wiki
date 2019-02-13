@@ -1,4 +1,1 @@
-Project Listings and Sign up
-
-# Floyd Universe
-  * Proposed by SK
+Welcome to the DHClass-Hub Wiki.
